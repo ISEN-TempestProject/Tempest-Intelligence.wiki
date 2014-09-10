@@ -8,7 +8,7 @@ Welcome to the project wikiii !
 
 # Index
 
-* [Why D language?](WhyD.md)
-* [Platform-related information](Platform.md)
-* [Environment setup](Env.md)
-* [Building the project](Build.md)
+* [Why D language?](WhyD)
+* [Platform-related information](Platform)
+* [Environment setup](Env)
+* [Building the project](Build)
