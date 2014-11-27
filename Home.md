@@ -12,3 +12,13 @@ Welcome to the project wikiii !
 * [Platform-related information](Platform)
 * [Environment setup](Env)
 * [Building the project](Build)
+
+
+# TODO
+Print stacktrace on segfault (may need to be enabled)
+From vibed documentation (bottom)
+```d
+import etc.linux.memoryerror;
+static if (is(typeof(registerMemoryErrorHandler)))
+	registerMemoryErrorHandler();
+```
