@@ -68,7 +68,7 @@ Open [.config](config) and save it in /tmp/crossgdc/.config
 
 You may need to update the line CT_CC_CUSTOM_LOCATION to match the current GCC version.
 
-Change CT_PREFIX_DIR to match the installation path where your non-root user have write access (`/tmp/crossgdc/${CT_TARGET}`)
+Change CT_PREFIX_DIR to match the installation path where your non-root user have write access to the dir and the upper dir (`/tmp/crossgdc/${CT_TARGET}`)
 
 ### Time to build !
 ```bash
