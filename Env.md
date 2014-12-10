@@ -1,7 +1,7 @@
 # Dub
 
 Via debian package manager:
-```
+```bash
 #!bash
 sudo apt-get install dub
 ```
@@ -9,7 +9,7 @@ sudo apt-get install dub
 # GDC for native builds
 
 Via debian package manager:
-```
+```bash
 #!bash
 sudo apt-get install gdc
 ```
@@ -22,13 +22,13 @@ Please contact thibaut.charles.fr@gmail.com to get the gdc precompiled binaries 
 ## Source compilation
 
 ### Directories
-```
+```bash
 mkdir /tmp/crossgdc
 cd /tmp/crossgdc
 ```
 
 ### Crosstool-ng
-```
+```bash
 #!bash
 CTNG_VERSION=1.19.0
 
@@ -42,7 +42,7 @@ export PATH=$PATH:$PWD/installed/bin
 ```
 
 ### GCC
-```
+```bash
 #!bash
 GCC_VERSION=4.8.2
 
@@ -52,7 +52,7 @@ tar xf gcc-${GCC_VERSION}.tar.bz2
 ```
 
 ### GDC patch
-```
+```bash
 #!bash
 cd /tmp/crossgdc
 git clone https://github.com/D-Programming-GDC/GDC.git
@@ -71,7 +71,7 @@ You may need to update the line CT_CC_CUSTOM_LOCATION to match the current GCC v
 Change CT_PREFIX_DIR to match the installation path where your non-root user have write access (`/tmp/crossgdc/${CT_TARGET}`)
 
 ### Time to build !
-```
+```bash
 #!bash
 cd /tmp/crossgdc
 ct-ng build arm-unknown-linux-gnueabi
@@ -85,7 +85,7 @@ Notes:
 # Documentation generation
 
 You need ddox to generate a nice documentation:
-```
+```bash
 #!bash
 cd /tmp
 git clone https://github.com/rejectedsoftware/ddox.git
