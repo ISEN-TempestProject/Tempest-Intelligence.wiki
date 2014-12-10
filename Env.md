@@ -37,6 +37,7 @@ wget http://crosstool-ng.org/download/crosstool-ng/crosstool-ng-${CTNG_VERSION}.
 tar xf crosstool-ng-${CTNG_VERSION}.tar.bz2
 cd crosstool-ng-${CTNG_VERSION}
 ./configure --prefix=$PWD/installed
+make -j8 && make install
 export PATH=$PATH:$PWD/installed/bin
 ```
 
@@ -66,12 +67,13 @@ git checkout gdc-4.8
 Open [.config](config) and save it in /tmp/crossgdc/.config
 
 You may need to update the line CT_CC_CUSTOM_LOCATION to match the current GCC version
+Change CT_PREFIX_DIR to match the installation path where your non-root user have write access (`/tmp/crossgdc/${CT_TARGET}`)
 
 ### Time to build !
 ```
 #!bash
 cd /tmp/crossgdc
-sudo ct-ng build arm-unknown-linux-gnueabi
+ct-ng build arm-unknown-linux-gnueabi
 ```
 Notes:
 * This may take much time to download needed source and build everything
