@@ -38,7 +38,7 @@ Improvements:
 - Autopilot issues, must implement a PID controller
 - Maybe other issues that need testing to be found
 
-### Launcher
+### [Launcher](https://github.com/ISEN-TempestProject/Tempest-Launcher)
 - Launches Tempest processes
 - Re launch them if they crash
 
