@@ -29,6 +29,7 @@ Improvements:
   - Travis integration (each time you change the code, unit tests are run on a server)
 - Good heading calculation
 - Good tacking decisions
+- Web interface to monitor hardware and emulate system to test it
 - Everything __seems__ to work, except the auto pilot
 
 Improvements:
