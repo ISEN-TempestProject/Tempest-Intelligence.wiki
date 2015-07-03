@@ -20,7 +20,6 @@
 Improvements:
 - Dirty codebase (mix of C and C++)
 - Socket data are not so easy to serialize/deserialize
-- Advanced filters on angle-value devices (vane, compass, etc...)
 
 ## [TCP API](https://github.com/ISEN-TempestProject/Tempest-TCPAPI)
 - TCP/IP communication, through network or localhost
@@ -41,6 +40,7 @@ Improvements:
 - Not enough tested on water
 - Autopilot issues, must implement a PID controller
 - Maybe other issues that need testing to be found
+- Advanced filters on angle-value devices (vane, compass, etc...)
 
 ## [Launcher](https://github.com/ISEN-TempestProject/Tempest-Launcher)
 - Launches Tempest processes
