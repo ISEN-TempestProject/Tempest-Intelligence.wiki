@@ -20,6 +20,8 @@
 Improvements:
 - Dirty codebase (mix of C and C++)
 - Socket data are not so easy to serialize/deserialize
+- The program fails to open PWM device files on first launch since boot
+- The IMU mai not be initialized correctly if powered at the same time that the beaglebone (PCB power issue). You may need to unplug and plug it back.
 
 ## [TCP API](https://github.com/ISEN-TempestProject/Tempest-TCPAPI)
 - TCP/IP communication, through network or localhost
