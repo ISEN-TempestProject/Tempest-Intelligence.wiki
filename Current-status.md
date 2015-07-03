@@ -1,4 +1,8 @@
-# [Hardware](https://github.com/ISEN-TempestProject/Tempest-HWDaemon)
+----
+# 26/06/2015
+----
+
+## [Hardware](https://github.com/ISEN-TempestProject/Tempest-HWDaemon)
 - Everything works !
   - IMU data
     - Compass
@@ -16,14 +20,15 @@
 Improvements:
 - Dirty codebase (mix of C and C++)
 - Socket data are not so easy to serialize/deserialize
+- Advanced filters on angle-value devices (vane, compass, etc...)
 
-# [TCP API](https://github.com/ISEN-TempestProject/Tempest-TCPAPI)
+## [TCP API](https://github.com/ISEN-TempestProject/Tempest-TCPAPI)
 - TCP/IP communication, through network or localhost
 - Serialize/deserialize hardware datas
 - Written in pure C (for language compatibility)
 
 
-# [Intelligence](https://github.com/ISEN-TempestProject/Tempest-Intelligence)
+## [Intelligence](https://github.com/ISEN-TempestProject/Tempest-Intelligence)
 - Written in D, because it's much easier than C++ to write and debug, and because we don't learn enough C++ to be fluent with it. Learning D is really easy if you already know (even barely) the main concepts that are found in C++, like templates, iterators, classes, etc...
 - Full of unit tests
   - Travis integration (each time you change the code, unit tests are run on a server)
@@ -37,7 +42,7 @@ Improvements:
 - Autopilot issues, must implement a PID controller
 - Maybe other issues that need testing to be found
 
-# [Launcher](https://github.com/ISEN-TempestProject/Tempest-Launcher)
+## [Launcher](https://github.com/ISEN-TempestProject/Tempest-Launcher)
 - Launches Tempest processes
 - Re launch them if they crash
 
